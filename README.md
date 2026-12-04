@@ -1,3 +1,5 @@
+![Kirifuji Nagisa (Swimsuit) wallpaper preview](assets/loading.jpg)
+
 # Kirifuji Nagisa (Swimsuit)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
